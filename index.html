@@ -2,182 +2,317 @@
 <html lang="en">
 
 <head>
-    <!-- Required meta tags -->
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/png" href="Vector.png">
 
-
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
-    <title>Mrcrrmm | Home</title>
+    <title>mrcrrmm</title>
 </head>
 
 <body>
-    <!-- Navbar
-    <div class="container-fluid position-fixed top-0" style="z-index: 1;">
-        <nav class="navbar navbar-expand-lg navbar-light mx-5 my-4 px-3  glass" style="border-radius: 1rem;">
-            <div class="container-fluid">
-                <a class="navbar-brand text-light fw-light" style="letter-spacing: -2px;" href="#home">
-                    doxi
-                </a>
+    <!-- macOS-inspired menu bar -->
+    <header class="menu-bar">
+        <div class="menu-left">
+            <a class="menu-apple" href="#home">
+                <img src="assets/Logo Black.png" style="height: 30px; width: 30px;" />
+            </a>
+            <a class="menu-item" href="#home">Doxi</a>
+        </div>
+        <div class="menu-right">
+            <span class="menu-icon"><i class="bi bi-wifi"></i></span>
+            <span class="menu-icon"><i class="bi bi-battery-full"></i></span>
+            <span class="menu-time" id="menuTime">Thu</span>
+        </div>
+    </header>
 
-                Toggle Buttonutton
-                <button class="navbar-toggler p-1" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"
-                    style="border-color: white; width: 40px; height: 40px;">
-                    <span class="navbar-toggler-icon" style="filter: invert(1); transform: scale(0.8)"></span>
-                </button>
+    <main id="home">
+        <!-- Hero / collage -->
+        <section class="hero min-vh-100 d-flex align-items-center">
+            <div class="container hero-inner">
+                <div class="hero-grid">
+                    <div class="hero-copy">
+                        <div class="hero-kicker">Portfolio!</div>
+                        <h1 class="hero-title">
+                            Welcome to my
+                            <span class="hero-title-accent">Portfolio!</span>
+                        </h1>
+                        <p class="hero-subtitle">
+                            I’m Marcus (or you can call me Doxi) — a third-year IT student building clean, user-first
+                            experiences.
+                            Welcome to a macOS-inspired showcase of my work.
+                        </p>
+                        <div class="hero-cta">
+                            <a class="btn btn-light btn-macos" href="#projects">
+                                <i class="bi bi-window-stack"></i>
+                                View projects
+                            </a>
+                            <a class="btn btn-outline-light btn-macos-outline" href="#about">
+                                <i class="bi bi-person-circle"></i>
+                                About me
+                            </a>
+                        </div>
+                    </div>
 
-                Home and About links
-                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
-                    <ul class="navbar-nav">
-                        <li class="nav-item">
-                            <a class="nav-link text-light fw-light" style="letter-spacing: -2px;" href="#home">Home</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link text-light fw-light" style="letter-spacing: -2px;"
-                                href="#about">About</a>
-                        </li>
-                    </ul>
+                    <div class="hero-stage" >
+                        <!-- Floating windows -->
+                        <article class="mac-window w-hero-photo">
+                            <div class="mac-titlebar">
+                                <span class="mac-dots">
+                                    <span class="dot dot-red"></span>
+                                    <span class="dot dot-yellow"></span>
+                                    <span class="dot dot-green"></span>
+                                </span>
+                                <span class="mac-title">random vid of me hihi</span>
+                                <span class="mac-actions">
+                                    <i class="bi bi-arrows-fullscreen"></i>
+                                </span>
+                            </div>
+                            <div class="mac-content">
+                                <div class="photo-frame">
+                                    <video class="photo-media" autoplay muted loop playsinline preload="metadata">
+                                        <source src="assets/landing video.MOV" type="video/mp4" />
+                                    </video>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="mac-window w-widget">
+                            <div class="mac-titlebar">
+                                <span class="mac-dots">
+                                    <span class="dot dot-red"></span>
+                                    <span class="dot dot-yellow"></span>
+                                    <span class="dot dot-green"></span>
+                                </span>
+                                <span class="mac-title">Welcome pu!</span>
+                            </div>
+                            <div class="mac-content p-3">
+                                <div class="qs-row">
+                                    <span class="qs-pill"><i class="bi bi-wifi"></i> I'm Doxi</span>
+                                    <span class="qs-pill"><i class="bi bi-bluetooth"></i> IT Student</span>
+                                </div>
+                                <div class="qs-row">
+                                    <span class="qs-pill"><i class="bi bi-brightness-high"></i> Mainly design?</span>
+                                </div>
+                                <div class="qs-slider">
+                                    <div class="qs-slider-track">
+                                        <span class="qs-slider-knob" style="left: 62%"></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="mac-window w-dialog">
+                            <div class="mac-titlebar">
+                                <span class="mac-dots">
+                                    <span class="dot dot-red"></span>
+                                    <span class="dot dot-yellow"></span>
+                                    <span class="dot dot-green"></span>
+                                </span>
+                                <span class="mac-title">heh</span>
+                            </div>
+                            <div class="mac-content p-3">
+                                <p class="dialog-text">
+                                    This portfolio is inspired by macOS's clean design and maybe because I recently
+                                    switched to MacOS. I was supposed to make it maximalist but eh. Believe in the
+                                    saying "Once you go Mac, you never go back 😇"
+                                </p>
+                            </div>
+                        </article>
+
+                        <article class="mac-window w-avatar">
+                            <div class="mac-titlebar">
+                                <span class="mac-dots">
+                                    <span class="dot dot-red"></span>
+                                    <span class="dot dot-yellow"></span>
+                                    <span class="dot dot-green"></span>
+                                </span>
+                                <span class="mac-title">Profile</span>
+                            </div>
+                            <div class="mac-content p-3">
+                                <div class="avatar-row">
+                                    <div class="avatar-ring">
+                                        <img src="assets/avatar.png" />
+                                    </div>
+                                    <div class="avatar-meta">
+                                        <div class="avatar-name">Marcus (Doxi)</div>
+                                        <div class="avatar-sub">IT student • UI/UX Designer</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <div class="hero-sheen"></div>
+                    </div>
                 </div>
             </div>
-        </nav>
-    </div>
+        </section>
 
-    Typography
-    <div class="container mt-5" id="home">
-        <div class="row">
-            <div class="col">
-                <div class="card my-5 bg-transparent border-0">
-                    <img src="landt.png">
-                </div>
-            </div>
-        </div>
-    </div> -->
-<div class="d-flex justify-content-center align-items-center min-vh-100">
-    <!-- About Me -->
-    <div class="container mb-5 glass " id="about" style="border-radius: 1rem;">
-        <div class="row d-flex justify-content-center align-items-center px-3">
-            <!-- Avatar -->
-            <div class="col-12 col-md-6 col-lg-4 d-flex justify-content-center">
-                <img src="avatar.png">
-            </div>
-            <div class="col-12 col-md-6 col-lg-5 my-5">
-                <h2 class="display-4 text-start text-light fw-light text-lg-start" style="letter-spacing: -2px;">
-                    Hello!
-                </h2>
-                <p class="text-start text-light fw-light my-2">
-                    This portfolio is currently under construction!
-                    <br>
-                    Be right back!
-                    <!-- Welcome! I’m Marcus but others call me Doxi. I’m a third-year IT student studying at
-                    Polytechnic University of the Philippines Sto. Tomas Campus. -->
-                    <!-- <br>
-                    <br>
-                    This will be my portfolio showcasing my works, activities, skills, and maybe some fun
-                    hobbies in my field. -->
-                </p>
-            </div>
-        </div>
-    </div>
-</div>
-    <!-- Cards
-    <div class="container mb-5 p-5 glass" id="about" style="border-radius: 1rem;">
-        <h2 class="display-4 mb-5 text-start text-light fw-light text-lg-start" style="letter-spacing: -2px;">
-            Projects
-        </h2>
-        <div class="row g-4 justify-content-center" style="margin-right: 25px; margin-left: 25px;">
-            Card 1
-
-            <div class="col-lg-3 col-md-4 col-sm-9">
-                <a href="https://mrcrrmm.github.io/iPhone-16e-showcase/" class="text-decoration-none">
-                    <div class="card text-white rounded-4 border-0"
-                        style="border-radius: 15px; position: relative; overflow: hidden;">
-                        <img src="16e.jpg" style="height:300px; object-fit:cover;">
-                        <div class="card-img-overlay d-flex flex-colum justify-content-center align-items-center">
-                            <h4 class="text-light fw-light" style="letter-spacing: -2px;">
-                                iPhone 16e
-                            </h4>
+        <!-- About -->
+        <section id="about" class="section min-vh-100 d-flex align-items-center">
+            <div class="container">
+                <article class="mac-window mac-window-wide">
+                    <div class="mac-titlebar">
+                        <span class="mac-dots">
+                            <span class="dot dot-red"></span>
+                            <span class="dot dot-yellow"></span>
+                            <span class="dot dot-green"></span>
+                        </span>
+                        <span class="mac-title">About me</span>
+                        <span class="mac-actions">
+                            <i class="bi bi-search"></i>
+                        </span>
+                    </div>
+                    <div class="mac-content p-4 p-md-5">
+                        <div class="row g-4 align-items-center">
+                            <div class="col-12 col-md-4 d-flex justify-content-center">
+                                <div class="about-avatar">
+                                    <img src="assets/picq.jpeg" />
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-8">
+                                <h2 class="section-title">Hello!</h2>
+                                <p class="section-text mb-0">
+                                    Welcome! I’m Marcus but others call me Doxi. I’m a third-year IT student studying at
+                                    Polytechnic
+                                    University of the Philippines Sto. Tomas Campus.
+                                    <br /><br />
+                                    This is my portfolio showcasing my works, activities, skills, and a few fun projects
+                                    in my field.
+                                </p>
+                            </div>
                         </div>
                     </div>
-                </a>
+                </article>
             </div>
+        </section>
 
+        <!-- Projects -->
+        <section id="projects" class="section section-tight min-vh-100 d-flex align-items-center">
+            <div class="container">
+                <article class="mac-window project-explorer-window">
+                    <div class="mac-titlebar">
+                        <span class="mac-dots">
+                            <span class="dot dot-red"></span>
+                            <span class="dot dot-yellow"></span>
+                            <span class="dot dot-green"></span>
+                        </span>
+                        <span class="mac-title">Projects</span>
+                        <span class="mac-actions">
+                            <i class="bi bi-grid-3x3-gap"></i>
+                        </span>
+                    </div>
+                    <div class="mac-content project-explorer-content">
+                        <div class="folder-board">
+                            <article class="project-folder project-folder-web" href="webdev.html">
+                                <div class="folder-carousel" aria-label="Web development projects">
+                                    <div class="folder-carousel-track">
+                                        <a class="folder-slide" href="https://mrcrrmm.github.io/iPhone-16e-showcase/"
+                                            target="_blank" rel="noreferrer">
+                                            <img src="assets/16e.jpg" alt="iPhone 16e project preview" />
+                                            <span class="folder-slide-title">iPhone 16e Showcase</span>
+                                        </a>
+                                        <a class="folder-slide" href="https://mrcrrmm.github.io/Banaue/" target="_blank"
+                                            rel="noreferrer">
+                                            <img src="assets/Banaue.png" alt="Banaue project preview" />
+                                            <span class="folder-slide-title">Banaue</span>
+                                        </a>
+                                        <a class="folder-slide" href="https://mrcrrmm.github.io/Attack-on-Titan-Gallery/"
+                                            target="_blank" rel="noreferrer">
+                                            <img src="assets/aot.png" alt="Attack on Titan project preview" />
+                                            <span class="folder-slide-title">Attack on Titan Gallery</span>
+                                        </a>
+                                        <a class="folder-slide" href="https://mrcrrmm.github.io/League-of-Legends-API/"
+                                            target="_blank" rel="noreferrer">
+                                            <img src="assets/LOL.jpg" alt="League of Legends API project preview" />
+                                            <span class="folder-slide-title">League of Legends API</span>
+                                        </a>
+                                    </div>
+                                </div>
 
-            Card 2
-            <div class="col-lg-3 col-md-4 col-sm-9">
-                <a href="https://mrcrrmm.github.io/Banaue/" class="text-decoration-none">
-                    <div class="card text-white rounded-5 border-0"
-                        style="border-radius: 15px; position: relative; overflow: hidden;">
-                        <img src="Banaue.png" style="height:300px; object-fit:cover;">
-                        <div class="card-img-overlay d-flex flex-colum justify-content-center align-items-center">
-                            <h4 class="text-light fw-light" style="letter-spacing: -2px;">
-                                Banaue
-                            </h4>
+                                <div class="folder-peek-stack" aria-hidden="true">
+                                    <img src="assets/16e.jpg" alt="" class="peek-card peek-one" />
+                                    <img src="assets/Banaue.png" alt="" class="peek-card peek-two" />
+                                    <img src="assets/aot.png" alt="" class="peek-card peek-three" />
+                                    <img src="assets/LOL.jpg" alt="" class="peek-card peek-four" />
+                                </div>
+
+                                <a class="folder-shell" href="webdev.html" aria-label="Open Web Development folder">
+                                    <div class="folder-tab"></div>
+                                    <div class="folder-body">
+                                        <i class="bi bi-folder2-open folder-icon"></i>
+                                    </div>
+                                </a>
+                                <h3 class="folder-title">Web Development</h3>
+                                <p class="folder-count">4 projects</p>
+                            </article>
+
+                            <article class="project-folder project-folder-empty">
+                                <div class="folder-peek-stack folder-peek-empty" aria-hidden="true"></div>
+                                <a class="folder-shell" href="appdev.html" aria-label="Open App Development folder">
+                                    <div class="folder-tab"></div>
+                                    <div class="folder-body">
+                                        <i class="bi bi-folder2-open folder-icon"></i>
+                                    </div>
+                                </a>
+                                <h3 class="folder-title">App Development</h3>
+                                <p class="folder-count">0 projects</p>
+                            </article>
                         </div>
                     </div>
-                </a>
+                </article>
             </div>
+        </section>
+    </main>
 
-            Card 3
-            <div class="col-lg-3 col-md-4 col-sm-9">
-                <a href="https://mrcrrmm.github.io/Attack-on-Titan-Gallery/" class="text-decoration-none">
-                    <div class="card text-white rounded-5 border-0"
-                        style="border-radius: 15px; position: relative; overflow: hidden;">
-                        <img src="aot.png" style="height:300px; object-fit:cover;">
-                        <div class="card-img-overlay d-flex flex-colum justify-content-center align-items-center">
-                            <h4 class="text-light fw-light" style="letter-spacing: -2px;">
-                                Attack on Titan
-                            </h4>
-                        </div>
-                    </div>
-                </a>
-            </div>
+    <!-- Dock / footer -->
+    <footer class="dock-wrap" aria-label="Footer dock">
+        <div class="dock">
+            <a class="dock-icon" href="https://github.com/mrcrrmm/" target="_blank" rel="noreferrer"
+                aria-label="GitHub">
+                <i class="bi bi-github"></i>
+            </a>
+            <a class="dock-icon"
+                href="https://www.instagram.com/mrcrrmm?utm_source=ig_web_button_share_sheet&igsh=bXF3ajNocHp4bmE0"
+                target="_blank" rel="noreferrer" aria-label="Instagram">
+                <i class="bi bi-instagram"></i>
+            </a>
+            <a class="dock-icon"
+                href="https://www.facebook.com/mrcrrmm?mibextid=wwXIfr&rdid=FmTW6CdUmKDWWDQ9&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1CnMjCkqPc%2F%3Fmibextid%3DwwXIfr"
+                target="_blank" rel="noreferrer" aria-label="Facebook">
+                <i class="bi bi-facebook"></i>
+            </a>
+            <span class="dock-sep" aria-hidden="true"></span>
+            <a class="dock-icon" href="#home" aria-label="Back to top">
+                <i class="bi bi-arrow-up"></i>
+            </a>
         </div>
-    </div> -->
+        <div class="dock-copyright">© 2025 mrcrrmm.</div>
+    </footer>
 
-    <!-- Footer -->
-    <!-- <div class="container-fluid text-center mt-4 py-3 glass">
-        <h5 class="text-light fw-light mt-2">
-            © 2025 mrcrrmm.
-        </h5>
-        <ul class="d-flex flex-row justify-content-center list-unstyled">
-            <li>
-                <a href="https://github.com/mrcrrmm/" class="nav-link footer-link px-3" target=":_blank">
-                    <i class="bi bi-github h2"></i>
-                </a>
-            </li>
-            <li>
-                <a href="https://www.instagram.com/mrcrrmm?utm_source=ig_web_button_share_sheet&igsh=bXF3ajNocHp4bmE0"
-                    class="nav-link footer-link px-3" target=":_blank">
-                    <i class="bi bi-instagram h2"></i>
-                </a>
-            </li>
-            <li>
-                <a href="https://www.facebook.com/mrcrrmm?mibextid=wwXIfr&rdid=FmTW6CdUmKDWWDQ9&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1CnMjCkqPc%2F%3Fmibextid%3DwwXIfr"
-                    class="nav-link footer-link px-3" target=":_blank">
-                    <i class="bi bi-facebook h2"></i>
-                </a>
-            </li>
-        </ul>
-    </div> -->
-    <!-- Optional JavaScript; choose one of the two! -->
-
-    <!-- Option 1: Bootstrap Bundle with Popper -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
         crossorigin="anonymous"></script>
-
-    <!-- Option 2: Separate Popper and Bootstrap JS -->
-    <!--
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
-    -->
+    <script>
+        (function () {
+            const el = document.getElementById("menuTime");
+            if (!el) return;
+            const fmt = new Intl.DateTimeFormat(undefined, {
+                weekday: "short",
+                hour: "2-digit",
+                minute: "2-digit",
+            });
+            const tick = () => {
+                el.textContent = fmt.format(new Date());
+            };
+            tick();
+            setInterval(tick, 30_000);
+        })();
+    </script>
 </body>
-
 
 </html>
